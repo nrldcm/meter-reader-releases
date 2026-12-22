@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "updated": "2026-12-22",
+  "rates": [
+    {
+      "code": "DANECO",
+      "period": "2026-12",
+      "perKwh": "13.48",
+      "source": "Maintainer's DANECO bill (residential)"
+    }
+  ]
+}

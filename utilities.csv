@@ -1,0 +1,146 @@
+code,name,region,area,kind
+ABRECO,"Abra Electric Cooperative","CAR","Abra",COOP
+BENECO,"Benguet Electric Cooperative","CAR","Benguet, Baguio City",COOP
+IFELCO,"Ifugao Electric Cooperative","CAR","Ifugao",COOP
+KAELCO,"Kalinga-Apayao Electric Cooperative","CAR","Kalinga, Apayao",COOP
+MOPRECO,"Mountain Province Electric Cooperative","CAR","Mountain Province",COOP
+INEC,"Ilocos Norte Electric Cooperative","Region I","Ilocos Norte",COOP
+ISECO,"Ilocos Sur Electric Cooperative","Region I","Ilocos Sur",COOP
+LUELCO,"La Union Electric Cooperative","Region I","La Union",COOP
+PANELCO I,"Pangasinan I Electric Cooperative","Region I","Pangasinan",COOP
+CENPELCO,"Central Pangasinan Electric Cooperative","Region I","Pangasinan",COOP
+PANELCO III,"Pangasinan III Electric Cooperative","Region I","Pangasinan",COOP
+BATANELCO,"Batanes Electric Cooperative","Region II","Batanes",COOP
+CAGELCO I,"Cagayan I Electric Cooperative","Region II","Cagayan",COOP
+CAGELCO II,"Cagayan II Electric Cooperative","Region II","Cagayan",COOP
+ISELCO I,"Isabela I Electric Cooperative","Region II","Isabela",COOP
+ISELCO II,"Isabela II Electric Cooperative","Region II","Isabela",COOP
+NUVELCO,"Nueva Vizcaya Electric Cooperative","Region II","Nueva Vizcaya",COOP
+QUIRELCO,"Quirino Electric Cooperative","Region II","Quirino",COOP
+AURELCO,"Aurora Electric Cooperative","Region III","Aurora",COOP
+PENELCO,"Peninsula Electric Cooperative","Region III","Bataan",COOP
+NEECO I,"Nueva Ecija I Electric Cooperative","Region III","Nueva Ecija",COOP
+NEECO II-A1,"Nueva Ecija II Electric Cooperative – Area 1","Region III","Nueva Ecija",COOP
+NEECO II-A2,"Nueva Ecija II Electric Cooperative – Area 2","Region III","Nueva Ecija",COOP
+SAJELCO,"San Jose City Electric Cooperative","Region III","Nueva Ecija",COOP
+PELCO I,"Pampanga I Electric Cooperative","Region III","Pampanga",COOP
+PELCO II,"Pampanga II Electric Cooperative","Region III","Pampanga",COOP
+PELCO III,"Pampanga III Electric Cooperative","Region III","Pampanga",COOP
+PRESCO,"Pampanga Rural Electric Service Cooperative","Region III","Pampanga",COOP
+TARELCO I,"Tarlac I Electric Cooperative","Region III","Tarlac",COOP
+TARELCO II,"Tarlac II Electric Cooperative","Region III","Tarlac",COOP
+ZAMECO I,"Zambales I Electric Cooperative","Region III","Zambales",COOP
+ZAMECO II,"Zambales II Electric Cooperative","Region III","Zambales",COOP
+BATELEC I,"Batangas I Electric Cooperative","Region IV-A","Batangas",COOP
+BATELEC II,"Batangas II Electric Cooperative","Region IV-A","Batangas",COOP
+FLECO,"First Laguna Electric Cooperative","Region IV-A","Laguna",COOP
+QUEZELCO I,"Quezon I Electric Cooperative","Region IV-A","Quezon",COOP
+QUEZELCO II,"Quezon II Electric Cooperative","Region IV-A","Quezon",COOP
+BISELCO,"Busuanga Island Electric Cooperative","MIMAROPA","Palawan",COOP
+LUBELCO,"Lubang Electric Cooperative","MIMAROPA","Occidental Mindoro",COOP
+MARELCO,"Marinduque Electric Cooperative","MIMAROPA","Marinduque",COOP
+OMECO,"Occidental Mindoro Electric Cooperative","MIMAROPA","Occidental Mindoro",COOP
+ORMECO,"Oriental Mindoro Electric Cooperative","MIMAROPA","Oriental Mindoro",COOP
+PALECO,"Palawan Electric Cooperative","MIMAROPA","Palawan",COOP
+ROMELCO,"Romblon Electric Cooperative","MIMAROPA","Romblon",COOP
+TIELCO,"Tablas Island Electric Cooperative","MIMAROPA","Romblon",COOP
+ALECO,"Albay Electric Cooperative","Region V","Albay",COOP
+CANORECO,"Camarines Norte Electric Cooperative","Region V","Camarines Norte",COOP
+CASURECO I,"Camarines Sur I Electric Cooperative","Region V","Camarines Sur",COOP
+CASURECO II,"Camarines Sur II Electric Cooperative","Region V","Camarines Sur",COOP
+CASURECO III,"Camarines Sur III Electric Cooperative","Region V","Camarines Sur",COOP
+CASURECO IV,"Camarines Sur IV Electric Cooperative","Region V","Camarines Sur",COOP
+FICELCO,"First Catanduanes Electric Cooperative","Region V","Catanduanes",COOP
+MASELCO,"Masbate Electric Cooperative","Region V","Masbate",COOP
+SORECO I,"Sorsogon I Electric Cooperative","Region V","Sorsogon",COOP
+SORECO II,"Sorsogon II Electric Cooperative","Region V","Sorsogon",COOP
+TISELCO,"Ticao Island Electric Cooperative","Region V","Masbate",COOP
+AKELCO,"Aklan Electric Cooperative","Region VI","Aklan",COOP
+ANTECO,"Antique Electric Cooperative","Region VI","Antique",COOP
+CAPELCO,"Capiz Electric Cooperative","Region VI","Capiz",COOP
+GUIMELCO,"Guimaras Electric Cooperative","Region VI","Guimaras",COOP
+ILECO I,"Iloilo I Electric Cooperative","Region VI","Iloilo",COOP
+ILECO II,"Iloilo II Electric Cooperative","Region VI","Iloilo",COOP
+ILECO III,"Iloilo III Electric Cooperative","Region VI","Iloilo",COOP
+CENECO,"Central Negros Electric Cooperative","Region VI","Negros Occidental",COOP
+NOCECO,"Negros Occidental Electric Cooperative","Region VI","Negros Occidental",COOP
+NONECO,"Northern Negros Electric Cooperative","Region VI","Negros Occidental",COOP
+BANELCO,"Bantayan Electric Cooperative","Region VII","Cebu",COOP
+BOHECO I,"Bohol I Electric Cooperative","Region VII","Bohol",COOP
+BOHECO II,"Bohol II Electric Cooperative","Region VII","Bohol",COOP
+CEBECO I,"Cebu I Electric Cooperative","Region VII","Cebu",COOP
+CEBECO II,"Cebu II Electric Cooperative","Region VII","Cebu",COOP
+CEBECO III,"Cebu III Electric Cooperative","Region VII","Cebu",COOP
+CELCO,"Camotes Electric Cooperative","Region VII","Cebu",COOP
+NORECO I,"Negros Oriental I Electric Cooperative","Region VII","Negros Oriental",COOP
+NORECO II,"Negros Oriental II Electric Cooperative","Region VII","Negros Oriental",COOP
+PROSIELCO,"Province of Siquijor Electric Cooperative","Region VII","Siquijor",COOP
+BILECO,"Biliran Electric Cooperative","Region VIII","Biliran",COOP
+DORELCO,"Don Orestes Romualdez Electric Cooperative","Region VIII","Leyte",COOP
+ESAMELCO,"Eastern Samar Electric Cooperative","Region VIII","Eastern Samar",COOP
+LEYECO II,"Leyte II Electric Cooperative","Region VIII","Leyte",COOP
+LEYECO III,"Leyte III Electric Cooperative","Region VIII","Leyte",COOP
+LEYECO IV,"Leyte IV Electric Cooperative","Region VIII","Leyte",COOP
+LEYECO V,"Leyte V Electric Cooperative","Region VIII","Leyte",COOP
+NORSAMELCO,"Northern Samar Electric Cooperative","Region VIII","Northern Samar",COOP
+SAMELCO I,"Samar I Electric Cooperative","Region VIII","Samar",COOP
+SAMELCO II,"Samar II Electric Cooperative","Region VIII","Samar",COOP
+SOLECO,"Southern Leyte Electric Cooperative","Region VIII","Southern Leyte",COOP
+ZAMCELCO,"Zamboanga City Electric Cooperative","Region IX","Zamboanga City",COOP
+ZANECO,"Zamboanga del Norte Electric Cooperative","Region IX","Zamboanga del Norte",COOP
+ZAMSURECO I,"Zamboanga del Sur I Electric Cooperative","Region IX","Zamboanga del Sur",COOP
+ZAMSURECO II,"Zamboanga del Sur II Electric Cooperative","Region IX","Zamboanga Sibugay",COOP
+BUSECO,"Bukidnon Second Electric Cooperative","Region X","Bukidnon",COOP
+CAMELCO,"Camiguin Electric Cooperative","Region X","Camiguin",COOP
+FIBECO,"First Bukidnon Electric Cooperative","Region X","Bukidnon",COOP
+LANECO,"Lanao del Norte Electric Cooperative","Region X","Lanao del Norte",COOP
+MOELCI I,"Misamis Occidental I Electric Cooperative","Region X","Misamis Occidental",COOP
+MOELCI II,"Misamis Occidental II Electric Cooperative","Region X","Misamis Occidental",COOP
+MORESCO I,"Misamis Oriental I Rural Electric Service Cooperative","Region X","Misamis Oriental",COOP
+MORESCO II,"Misamis Oriental II Rural Electric Service Cooperative","Region X","Misamis Oriental",COOP
+DANECO,"Davao del Norte Electric Cooperative","Region XI","Davao del Norte",COOP
+DASURECO,"Davao del Sur Electric Cooperative","Region XI","Davao del Sur",COOP
+DORECO,"Davao Oriental Electric Cooperative","Region XI","Davao Oriental",COOP
+NORDECO,"Northern Davao Electric Cooperative","Region XI","Davao de Oro, Davao del Norte",COOP
+COTELCO,"Cotabato Electric Cooperative","Region XII","Cotabato",COOP
+SOCOTECO I,"South Cotabato I Electric Cooperative","Region XII","South Cotabato",COOP
+SOCOTECO II,"South Cotabato II Electric Cooperative","Region XII","South Cotabato, Sarangani, General Santos",COOP
+SUKELCO,"Sultan Kudarat Electric Cooperative","Region XII","Sultan Kudarat",COOP
+ANECO,"Agusan del Norte Electric Cooperative","Caraga","Agusan del Norte",COOP
+ASELCO,"Agusan del Sur Electric Cooperative","Caraga","Agusan del Sur",COOP
+DIELCO,"Dinagat Island Electric Cooperative","Caraga","Dinagat Islands",COOP
+SIARELCO,"Siargao Electric Cooperative","Caraga","Surigao del Norte",COOP
+SURNECO,"Surigao del Norte Electric Cooperative","Caraga","Surigao del Norte",COOP
+SURSECO I,"Surigao del Sur I Electric Cooperative","Caraga","Surigao del Sur",COOP
+SURSECO II,"Surigao del Sur II Electric Cooperative","Caraga","Surigao del Sur",COOP
+BASELCO,"Basilan Electric Cooperative","BARMM","Basilan",COOP
+CASELCO,"Cagayan de Sulu Electric Cooperative","BARMM","Tawi-Tawi",COOP
+COTELCO-PPALMA,"Cotabato Electric Cooperative – PPALMA","BARMM","Cotabato",COOP
+LASURECO,"Lanao del Sur Electric Cooperative","BARMM","Lanao del Sur",COOP
+MAGELCO,"Maguindanao Electric Cooperative","BARMM","Maguindanao",COOP
+SIASELCO,"Siasi Electric Cooperative","BARMM","Sulu",COOP
+SULECO,"Sulu Electric Cooperative","BARMM","Sulu",COOP
+TAWELCO,"Tawi-Tawi Electric Cooperative","BARMM","Tawi-Tawi",COOP
+MERALCO,"Manila Electric Company","NCR","Metro Manila, Bulacan, Rizal, Cavite, parts of Laguna/Quezon/Pampanga/Batangas",PRIVATE
+AEC,"Angeles Electric Corporation","Region III","Angeles City",PRIVATE
+CEDC,"Clark Electric Distribution Corporation","Region III","Clark Freeport Zone",PRIVATE
+CELCOR,"Cabanatuan Electric Corporation","Region III","Cabanatuan City",PRIVATE
+OEDC,"Olongapo Electricity Distribution Company","Region III","Olongapo City",PRIVATE
+SEZ,"Subic EnerZone Corporation","Region III","Subic Bay Freeport Zone",PRIVATE
+SFELAPCO,"San Fernando Electric Light and Power Company","Region III","San Fernando, Pampanga",PRIVATE
+TEI,"Tarlac Electric, Inc.","Region III","Tarlac City",PRIVATE
+DECORP,"Dagupan Electric Corporation","Region I","Dagupan City",PRIVATE
+FBPC,"First Bay Power Corporation","Region IV-A","Bauan, Batangas",PRIVATE
+IEEC,"Ibaan Electric and Engineering Corporation","Region IV-A","Ibaan, Batangas",PRIVATE
+LEZ,"Lima EnerZone Corporation","Region IV-A","Lima Technology Center, Batangas",PRIVATE
+MORE,"MORE Electric and Power Corporation","Region VI","Iloilo City",PRIVATE
+NEPC,"Negros Electric and Power Corporation","Region VI","Bacolod and nearby (former CENECO area)",PRIVATE
+VECO,"Visayan Electric Company","Region VII","Metro Cebu",PRIVATE
+MECO,"Mactan Electric Company","Region VII","Lapu-Lapu City, Cebu",PRIVATE
+MEZ,"Mactan EnerZone Corporation","Region VII","Mactan Economic Zone",PRIVATE
+BEZ,"Balamban EnerZone Corporation","Region VII","Balamban, Cebu",PRIVATE
+BLCI,"Bohol Light Company, Inc.","Region VII","Tagbilaran City",PRIVATE
+CEPALCO,"Cagayan Electric Power and Light Company","Region X","Cagayan de Oro City",PRIVATE
+ILPI,"Iligan Light and Power, Inc.","Region X","Iligan City",PRIVATE
+DLPC,"Davao Light and Power Company","Region XI","Davao City, Panabo, Carmen, Dujali, Sto. Tomas",PRIVATE
+CLPC,"Cotabato Light and Power Company","Region XII","Cotabato City",PRIVATE
